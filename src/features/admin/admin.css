@@ -1,0 +1,10 @@
+/* Vistas de administración */
+.admin-shortcuts{display:grid;grid-template-columns:1fr 1fr;gap:10px}.admin-shortcuts button{display:flex;align-items:center;gap:10px;text-align:left;border:1px solid #e7edf5;background:#fff;border-radius:9px;padding:13px;color:#355273;font-size:11px;cursor:pointer}.admin-shortcuts button:hover{border-color:#8db2ee;background:#f7faff}.admin-shortcuts svg{width:18px;color:#2869df}.admin-tabs{display:flex;gap:8px;border-bottom:1px solid #e9edf4;margin-bottom:15px}.admin-tabs button{border:0;background:transparent;color:#74849a;padding:10px 14px;font-size:11px;cursor:pointer;border-bottom:2px solid transparent}.admin-tabs button.selected{color:#2869df;border-bottom-color:#2869df;font-weight:700}.admin-list>div{display:flex;align-items:center;gap:12px;padding:14px 8px;border-bottom:1px solid #eef1f5;color:#3476d7}.admin-list>div span:nth-child(2){flex:1}.admin-list b,.admin-list small{display:block}.admin-list b{font-size:11px;color:#2b405e}.admin-list small{font-size:9px;color:#8b9bb0;margin-top:4px}
+@media(max-width:520px){.admin-shortcuts{grid-template-columns:1fr}}
+.row-actions{white-space:nowrap}
+.row-action:disabled{opacity:.35;cursor:not-allowed}
+.row-action:not(:disabled):hover{color:#2869df}
+.setting-field{align-items:center;gap:20px}
+.setting-input{display:inline-flex;align-items:center;gap:6px;font-weight:650;color:#35455e}
+.setting-input input{width:78px;border:1px solid #e0e6ef;border-radius:7px;padding:9px 10px;font:inherit;font-size:11px;text-align:right}
+.setting-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:20px}

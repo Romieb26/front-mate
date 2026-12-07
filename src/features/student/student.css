@@ -1,0 +1,15 @@
+/* Vistas del estudiante */
+.student-task-row{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #eff2f6}
+.task-icon,.lab-symbol{width:34px;height:34px;border-radius:9px;background:#edf4ff;color:#3478df;display:grid;place-items:center;flex-shrink:0}
+.task-info{flex:1;min-width:0}
+.task-info b,.task-info small{display:block}
+.task-info b{font-size:10px;color:#263a59}
+.task-info small{font-size:9px;color:#97a3b4;margin-top:4px}
+.big-progress{padding:8px 0 15px}
+.big-progress strong{display:block;font-size:30px;color:#1b3154;margin-bottom:10px}
+.big-progress small{display:block;color:#8b9bb0;font-size:9px;margin-top:8px}
+.big-progress .bar{height:9px}
+.big-progress .bar i{background:#2869df}
+.lab-card .lab-symbol{width:42px;height:42px}
+.lab-card h3{margin:12px 0 7px}
+.lab-card p{min-height:34px;line-height:1.6;margin-bottom:14px}

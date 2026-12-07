@@ -1,0 +1,8 @@
+.admin-list .group-teacher{border:1px solid #e2e8f0;border-radius:8px;padding:8px 10px;background:#fff;color:#52647c;font-size:11px;max-width:200px}
+.admin-list .outline-btn{white-space:nowrap}
+.enroll-list{max-height:320px;overflow:auto;border:1px solid #eef1f5;border-radius:8px}
+.enroll-list label{display:flex;align-items:center;gap:10px;margin:0;padding:10px 12px;border-bottom:1px solid #eef1f5;cursor:pointer}
+.enroll-list label input{width:auto;margin:0}
+.enroll-list b{font-size:11px;color:#2b405e;display:block}.enroll-list small{font-size:9px;color:#8b9bb0}
+.primary-btn:disabled{opacity:.6;cursor:default}
+@media(max-width:720px){.admin-list>div{flex-wrap:wrap}}

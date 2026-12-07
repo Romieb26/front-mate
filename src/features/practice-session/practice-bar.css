@@ -1,0 +1,4 @@
+.practice-bar{position:sticky;top:0;z-index:5;margin-bottom:16px;border-left:4px solid #3195ef}
+.practice-bar .pb-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.practice-bar .pb-head h3{margin:2px 0 0}
+.practice-bar .pb-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
