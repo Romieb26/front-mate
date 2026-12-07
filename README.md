@@ -7,15 +7,19 @@ eventos y las métricas vienen de la API, y **la calificación de los retos la h
 ## Requisitos
 
 - Node.js 20 o superior y npm.
-- La API `limd-backend` corriendo (ver su README).
+- API `limd-backend` disponible: en producción se usa la desplegada en Railway, o bien una local (ver README del backend).
 
 ## Ejecutar en desarrollo
 
 ```bash
-cp .env.example .env      # VITE_API_URL=http://localhost:8000 (dirección de la API)
+cp .env.example .env      # ya apunta al back en Railway (producción)
 npm install
 npm run dev               # abre la dirección que indique Vite (normalmente http://localhost:5173)
 ```
+
+> **Backend (Railway, producción):** `VITE_API_URL=https://glistening-spontaneity-production-1376ffe2.up.railway.app` (rutas en raíz, **sin** prefijo `/api`).
+> **Backend local:** cambia en `.env` a `VITE_API_URL=http://localhost:8000`.
+> Nota: el prefijo `/api` solo lo usa el Nginx del despliegue completo con Docker (`docker-compose.full.yml`), no el backend expuesto directo en Railway.
 
 ## Primer acceso y datos
 
